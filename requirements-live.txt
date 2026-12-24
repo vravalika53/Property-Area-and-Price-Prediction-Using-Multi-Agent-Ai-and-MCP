@@ -1,0 +1,9 @@
+streamlit
+pandas
+python-dotenv
+requests
+fastmcp
+langgraph
+langchain-openai
+pydantic
+psycopg2-binary
